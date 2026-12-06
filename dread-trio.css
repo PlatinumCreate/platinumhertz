@@ -1,0 +1,16 @@
+/* Dread Trio additions. Loaded after styles.css, which stays untouched. */
+.banner { width: 100%; max-height: 80vh; object-fit: cover; margin-bottom: 2.5rem; }
+.dread .pack { background: #0d2a2c; }
+.dread .facts div { background: #0d2a2c; }
+.dread .facts dt { color: #b5d3d3; }
+.dread .pack-head h1 { font-size: clamp(2.5rem, 7vw, 5rem); color: var(--gold); }
+.monsters { grid-template-columns: repeat(3, 1fr); }
+.monsters figcaption p { margin: 1rem 0 0; }
+.notes ul { margin: 0 0 1em; padding-left: 1.2rem; }
+.notes li { margin-bottom: .5em; }
+
+/* home page teaser */
+.teaser { padding: 4rem clamp(1rem, 5vw, 4rem); }
+.teaser img { width: 100%; max-height: 60vh; object-fit: cover; margin-bottom: 1.5rem; }
+
+@media (max-width: 860px) { .monsters { grid-template-columns: 1fr; } }
