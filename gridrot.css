@@ -1,0 +1,6 @@
+/* Gridrot additions. Loaded after styles.css and dread-trio.css. */
+.gridrot .pack { background: #14231d; }
+.gridrot .facts div { background: #14231d; }
+.gridrot .facts dt { color: #b9d2c5; }
+.gridrot .pack-head h1 { font-size: clamp(2.5rem, 7vw, 5rem); font-weight: 500; letter-spacing: .12em; color: #faecd0; }
+.gridrot .split figcaption p { margin: 0; }
